@@ -4,6 +4,8 @@ Welcome to the official repository for AlgPred, a web server that integrates mul
 
 Web Server: https://webs.iiitd.edu.in/raghava/algpred/
 
+ZENODO : https://doi.org/10.5281/zenodo.20108495
+
 ## Citation
 
 Saha, S., & Raghava, G. P. S. (2006).
